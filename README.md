@@ -1,10 +1,24 @@
-<h1 align="center"> BuscadorDeCep </h1>
+# Buscador de CEP
 
-- `Este é um buscador de CEP feito em JavaScript que consome uma API para buscar CEPs.`
-- `Com ele, você pode facilmente encontrar informações sobre endereços em todo o Brasil.`
-- `Basta digitar o CEP desejado e o buscador retornará as informações correspondentes.`
+Digite um CEP e veja rua, bairro, cidade e estado, consultando a API pública ViaCEP.
 
+**Teste online:** [devfernandes.com.br/projetos/buscadorDeCep/](https://devfernandes.com.br/projetos/buscadorDeCep/)
 
+![Tela do projeto](docs/tela.png)
 
+## Funcionalidades
 
-![Badge Finalizado](https://img.shields.io/static/v1?label=STATUS&message=Finalizado&color=GREEN&style=for-the-badge)
+- Consulta à API [ViaCEP](https://viacep.com.br) por JSONP (um script com callback), sem biblioteca.
+- Preenche rua, bairro, cidade e estado automaticamente.
+- Botão para limpar a pesquisa.
+- Cartão responsivo, que ocupa a largura do celular.
+
+## Tecnologias
+
+HTML, CSS e JavaScript.
+
+## Como rodar
+
+Não precisa instalar nada: baixe o repositório e abra o `index.html` no navegador.
+
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
